@@ -1,0 +1,5 @@
+k_factors,method,mse_all_pairs_mean,mse_all_pairs_std,pair_accuracy_mean,within_mse_mean,within_accuracy_mean,exact_recovery_rate,false_positive_cross_pairs_mean
+1,kmeans,0.0,0.0,1.0,0.0,1.0,1.0,0.0
+1,kmeans++,0.0,0.0,1.0,0.0,1.0,1.0,0.0
+2,kmeans,132.01133333333334,180.5622860109979,0.4713333333333333,0.0,1.0,0.07,7.93
+2,kmeans++,38.318666666666665,115.66689996192234,0.862,0.0,1.0,0.64,2.07
